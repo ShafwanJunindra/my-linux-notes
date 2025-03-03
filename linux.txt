@@ -1,0 +1,16 @@
+-Berisi perintah,explore,record,track,pengertian,fungsi yang ada di linux 
+-pakai fedora
+-Fedora sendiri adalah salah satu distribusi(distro) Linux yang dikembangkan oleh komunitas dan di sponsori oleh Red Hat.
+-sudo => singkatan dari "superuser do" ini digunakan untuk menjalankan perintah dengan hak akses root atau administrator, yang memungkinkan pengguna melakukan perubahan penting di dalam sistem
+-dnf(Dandified YUM) => adalah alat manajemen paket(package) yang di gunakan di Fedora dan distribusi Red Hat lainnya untuk mengelola perangkat lunak
+-dnf digunakan untuk menginstal,memperbarui,menghapus,dan mencari paket(package) perintahangkat lunak
+-install => adalah perintah yang digunakan bersama dengan manajer paket(package manager) seperti dnf,apt,dll untuk menginstall perangkat lunak
+-ls => Berfungsi menampilkan isi dari suatu direktori.
+-mkdir => Berfungsi membuat suatu direktori.
+-rm => Berfungsi untuk menghapus file atau direktori.
+-sudo => Berfungsi untuk merubah user biasa menjadi memiliki akses/kekuasaan seperti root.
+-who => Berfungsi untuk menampilkan user siapa saja yang sedang login.
+-cd => Sama seperti fungsi command line dalam windows, yaitu untuk berpindah kesuatu direktori.
+-cp => Berfungsi untuk menyalin file
+-kill => Berfungsi menghentikan proses suatu program.
+-sensors => cek suhu
