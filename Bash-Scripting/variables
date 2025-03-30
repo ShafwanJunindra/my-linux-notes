@@ -1,0 +1,17 @@
+# !/bin/bash
+
+myname="afan"
+myage="16"
+
+echo "Hello, My name is $myname."
+echo "I'm $myage years old."
+
+word="fun"
+
+echo "linux is $word"
+echo "fedora is $word"
+
+files=$(pwd)
+now=$(date)
+echo "im in $files"
+echo "The system time and date is  : $now"

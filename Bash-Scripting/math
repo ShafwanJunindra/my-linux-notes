@@ -1,0 +1,9 @@
+# !/bin/bash
+
+expr 10 + 20
+
+mynum1=10
+
+mynum2=50
+
+echo $mynum1 + $mynum2

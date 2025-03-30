@@ -1,0 +1,42 @@
+# !/bin/bash
+
+#example 1
+
+mynum=900
+
+#-eq artinya equal to (sama dengan) untuk membandingkan angka. 
+if [ $mynum -gt 200 ]
+then
+    echo "The condition is true"
+else
+   echo " The variable does not equal 200."
+fi
+#fi adalah kebalikan dari if, digunakan untuk menutup blok if.
+
+#-ne => not equal
+#-gt => greater then
+
+#example 2
+# !/bin/bash
+
+#[ -f FILE ] adalah kondisi untuk mengecek apakah file ada.
+if [ -f ~/myfile ]
+#~/myfle merujuk ke file bernama myfle di home directory (~).
+then 
+     echo "The file exits."
+else 
+    echo "The file does not exits."
+fi
+
+#example 3
+command=/usr/bin/htop
+
+if [ -f $command ]
+then echo "$command is avaible, lets run it.."
+else
+echo "$command is Not avaible, installing..."
+sudo dnf update && sudo dnf install -y htop
+fi
+
+$command
+

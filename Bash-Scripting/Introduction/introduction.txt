@@ -1,0 +1,20 @@
+fun fact -> bash is programming language
+
+class 1 : introduction & welcome
+class 2 : hello word
+class 3 : Variables
+class 4 : Math Functions
+class 5 : if statement
+clsss 6 : exit codes
+class 7 : while loops
+class 8 : Universal update script
+class 9 : For loops
+class 10 : filesystem location for scripts
+class 11 : Data Streams
+class 12 : Functions
+class 13 : case statement
+class 14 : scheduling jobs(part1)
+class 15 : scheduling jobs (part2)
+class 16 : Arguments
+class 17 : Creating a Backup Script
+class 18 : closing

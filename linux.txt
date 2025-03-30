@@ -14,3 +14,32 @@
 -cp => Berfungsi untuk menyalin file
 -kill => Berfungsi menghentikan proses suatu program.
 -sensors => cek suhu
+-uname -r => cek versi kernel
+-sudo dnf update => update daftar paket di sistem
+-sudo dnf upgrade => perbarui semua paket termasuk kernel
+-sudo dnf upgrade kernel => upgrade kernel saja
+-sudo dnf list installed => menampilkan daftar semua paket yang terinstall
+-sudo dnf clean all => membersihkan chache dnf untuk menghemat ruang
+-sudo reboot => restat sistem
+-sudo poweroff => mematikan sistem
+-pwd => menampilkan direktori saat ini
+-id => menampilkan uid,gid,dan grub pengguna
+-adduser <username> => buat pengguna baru
+-deluser <username> => hapus pengguna
+-chown => mengubah kepemilikan file/direktori
+-chmod 755 <file> => mengubah izin akses file
+-ip a => menampilkan informasi alamat ip
+-ping <alamat> => mengecek koneksivitas ke host atau server tertentu
+-curl <url> => mengunduh konten dari url
+-wget <url> => mengunduh file dari url
+-netstat -tulnp => menampilkan daftar port yang digunakan
+-chmod +x lampp => untuk execute
+-cat -> menampilkan isi sebuah file
+
+-
+#bash
+-echo $SHELL -> untuk menampilkan shell default yang dikonfigurasi untuk akun pengguna
+-echo $myname => tampilin variable
+-myname ="afan" => create variable
+-expr => digunakan untuk melakukan operasi aritmatika dan manipulasi string di shell.
+contoh => expr 10 + 20 => 30
