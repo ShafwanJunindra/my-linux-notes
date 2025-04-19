@@ -35,6 +35,8 @@
 -netstat -tulnp => menampilkan daftar port yang digunakan
 -chmod +x lampp => untuk execute
 -cat -> menampilkan isi sebuah file
+-grep => mencari teks atau pola tertentu di dalam sebuah file atau output
+-q artinya **quiet mode**, jadi dia tidak menampilkan output ke terminal.
 
 -
 #bash
@@ -43,3 +45,10 @@
 -myname ="afan" => create variable
 -expr => digunakan untuk melakukan operasi aritmatika dan manipulasi string di shell.
 contoh => expr 10 + 20 => 30
+-Exit code adalah angka yang diberikan oleh sebuah perintah atau script saat selesai dijalankan, yang menunjukkan apakah perintah itu sukses atau gagal
+-0	Berhasil (success) ✅
+1	Kesalahan umum (general error) ❌
+2	Misuse of shell builtins ❌
+126	Tidak bisa dieksekusi ❌
+127	Perintah tidak ditemukan ❌
+130	Dihentikan dengan Ctrl+C ❌

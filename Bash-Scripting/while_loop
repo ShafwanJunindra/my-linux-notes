@@ -1,0 +1,24 @@
+#!/bin/bash
+
+myvar=1  # Inisialisasi variabel myvar dengan nilai 1
+
+while [ $myvar -le 10 ]  # Loop berjalan selama myvar <= 10
+do 
+   echo $myvar  # Menampilkan nilai myvar saat ini
+   myvar=$(( $myvar + 1 ))  # Menambah myvar +1 setiap iterasi
+   sleep 0.5  # Jeda 0.5 detik sebelum iterasi berikutnya
+done
+
+
+#example 2
+
+#!/bin/bash
+
+myvar=1
+
+while [ -f ~/testfile  ]
+do
+echo "As of $(date) The test file exists"
+sleep 5
+done
+echo "The file no longer exists. Exiting."

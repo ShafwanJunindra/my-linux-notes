@@ -1,0 +1,37 @@
+# !/bin/bash
+
+package=htop
+
+sudo dnf install $package >>  package_install_result.log
+#>> package_install_result.log → Menyimpan output instalasi ke file log.
+
+if [ $? -eq 0 ]
+then
+    echo "the installaton of $package was successful."
+    echo "the new command is avaible here"
+    which $package
+else 
+    echo "$package failed to install." >> package_install_failure.log
+#Menyimpan pesan error ke file package_install_failure.log.
+fi
+
+#example 2
+
+#!/bin/bash
+
+directory=/etc
+if [ -d $directory ]
+#-d adalah operator untuk mengecek apakah variabel berisi direktori yang ada.
+then
+    echo "The directory $directory exists."
+    exit 0
+    #Jika direktori ada, maka mencetak pesan dan keluar dari script dengan kode 0 (sukses).
+else
+    echo "The directory $directory doesn't exist."
+    exit 1
+fi
+
+#Baris ini tidak akan pernah dijalankan, karena script sudah keluar dengan exit 0 atau exit 1.
+echo "The exit code for this script run is: $?"
+echo "You didn't see that statement."
+echo "You won't see this one either."

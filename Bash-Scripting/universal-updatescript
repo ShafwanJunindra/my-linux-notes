@@ -1,0 +1,11 @@
+#!/bin/bash
+
+release_file=/etc/os-release
+
+if grep -q "Fedora" $release_file
+then
+#The host is based on Debian or ubuntu
+#Run the dnf version of the command
+sudo dnf update
+sudo dnf dist-upgrade
+fi
